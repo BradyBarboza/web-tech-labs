@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Get in Touch | Email API Lab</title>
+  <link rel="stylesheet" href="../styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js" defer></script>
+  <script src="script.js" type="module"></script>
+</head>
+<body class="email-page">
+  <header class="top"><a href="../">Web Tech Labs</a><span>Email API</span></header>
+  <main class="stack">
+    <div>
+      <h1>Get in touch.</h1>
+      <p class="intro">Got a question or a project idea? Send a note.</p>
+    </div>
+    <form class="panel contact" id="contact-form">
+      <label for="name">Name</label>
+      <input id="name" name="name" autocomplete="name" required maxlength="80">
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" autocomplete="email" required maxlength="160">
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" required maxlength="1500"></textarea>
+
+      <div class="trap" aria-hidden="true">
+        <label for="website">Leave this field blank</label>
+        <input id="website" name="website" autocomplete="off" tabindex="-1">
+      </div>
+
+      <button id="send" type="submit">Send message <span aria-hidden="true">↗</span></button>
+      <p id="status" role="status"></p>
+    </form>
+  </main>
+</body>
+</html>

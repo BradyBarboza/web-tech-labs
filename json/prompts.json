@@ -1,0 +1,14 @@
+[
+  {"category":"Drums","text":"Build a beat with just a kick, a rimshot and a shaker."},
+  {"category":"Bass","text":"Write a bass line on one note. Let the rhythm do the work."},
+  {"category":"Sampling","text":"Record a sound in your room and turn it into a percussion hit."},
+  {"category":"Keys","text":"Play two chords, then move just one note the second time around."},
+  {"category":"Arrangement","text":"Start your track with the chorus and work backwards."},
+  {"category":"Drums","text":"Make a four-bar loop. Take the kick out of the last bar."},
+  {"category":"Texture","text":"Reverse a piano note and use it to lead into a new section."},
+  {"category":"Vocals","text":"Hum a short melody, then play it on a different instrument."},
+  {"category":"Bass","text":"Try a bass line that only plays between the kick hits."},
+  {"category":"Arrangement","text":"Drop everything except the hi-hat for one bar before the hook."},
+  {"category":"Sampling","text":"Chop one chord into three pieces and play them out of order."},
+  {"category":"Keys","text":"Write a melody using three notes. Change the rhythm each time it repeats."}
+]
